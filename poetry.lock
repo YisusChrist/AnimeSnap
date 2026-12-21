@@ -904,38 +904,38 @@ files = [
 
 [[package]]
 name = "pyqt5-sip"
-version = "12.20.1"
+version = "12.20.2"
 description = "The sip module support for PyQt5"
 optional = true
 python-versions = ">=3.10"
 groups = ["main"]
 markers = "extra == \"qt5\""
 files = [
-    {file = "pyqt5_sip-12.20.1-cp310-cp310-macosx_10_9_universal2.whl", hash = "sha256:c02e4a62433e6a3d98e669b2f373a9809f69e6648c639b09647d36b5fc0c1961"},
-    {file = "pyqt5_sip-12.20.1-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:9e32a1970bb5040ae81053a5b1b2cf6b97cb49924b3031b933fde1bdb4959de2"},
-    {file = "pyqt5_sip-12.20.1-cp310-cp310-win32.whl", hash = "sha256:91a7aa4e98f7ac318869be9b7d0e87df7fd0ab3bab561f173c2948a991e90de1"},
-    {file = "pyqt5_sip-12.20.1-cp310-cp310-win_amd64.whl", hash = "sha256:948088ac5f05e09ce313b7a5b8f3e585ee6e6bca27961445302d230be62c2db4"},
-    {file = "pyqt5_sip-12.20.1-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:7be2c759917fc9be925f001c1ad0d0532f8ea4131016ef3f31087e86113489fa"},
-    {file = "pyqt5_sip-12.20.1-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:36212154c64f91c4d1584ea1792e5e71a7502f53a10a3b52659f660243e461eb"},
-    {file = "pyqt5_sip-12.20.1-cp311-cp311-win32.whl", hash = "sha256:9851d4417a348d573318853acb0a7deec36a42f8f992dbd71dba50c40657a806"},
-    {file = "pyqt5_sip-12.20.1-cp311-cp311-win_amd64.whl", hash = "sha256:7723028416fdf4f06539ef7bd85652fdf0896bb808529d0c78c87d3d926c5bc4"},
-    {file = "pyqt5_sip-12.20.1-cp312-cp312-macosx_10_9_universal2.whl", hash = "sha256:9f5c9571c09ad76818797f5a478e2822f4cbff856d784e43932d066ecfaa010e"},
-    {file = "pyqt5_sip-12.20.1-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:b3df856ad5cb8399c52997ec67074e0295d7bcd2b35199fa0e6387f7c609e08a"},
-    {file = "pyqt5_sip-12.20.1-cp312-cp312-win32.whl", hash = "sha256:62e3e2ce307c7879c8b02867ecb84d3501a022e915ed3c97374069fa303d6982"},
-    {file = "pyqt5_sip-12.20.1-cp312-cp312-win_amd64.whl", hash = "sha256:c3f05d231d3a57d3fda6ed7edd83c376d0d42ec5d5f1f1558be26a86e1343440"},
-    {file = "pyqt5_sip-12.20.1-cp313-cp313-macosx_10_13_universal2.whl", hash = "sha256:49f6b284220aa9cad3901f24b964a7e722ec62dd3d9df9ede97dc436c7edd5f2"},
-    {file = "pyqt5_sip-12.20.1-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:f0a9f1eeae6ffe25f29b4e58bbd0cd77dfadbcc08de0fdab74f2f089c51a05b1"},
-    {file = "pyqt5_sip-12.20.1-cp313-cp313-win32.whl", hash = "sha256:056c141ffc479697f2dfd67198bc461c5a107c9fed4d0c283e0387c83ece5b26"},
-    {file = "pyqt5_sip-12.20.1-cp313-cp313-win_amd64.whl", hash = "sha256:fe8129359f904934bc1be1ef0be29bae96bb35bfc57fa6bb28b71f0cb918e47f"},
-    {file = "pyqt5_sip-12.20.1-cp314-cp314-macosx_10_15_universal2.whl", hash = "sha256:b822f36f3665f59c7856f1fbf88a3ce7a4046c20e3eb03cd13b4203117e7a1ce"},
-    {file = "pyqt5_sip-12.20.1-cp314-cp314-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:d815b444fba57024a5f051905286c048792ded4edc89ea5de40a8c5f2f8fcd21"},
-    {file = "pyqt5_sip-12.20.1-cp314-cp314-win32.whl", hash = "sha256:d6f3aefdc344d91a6c4a50c3a0d85cc6b28435180792decf968a5c947839cd0a"},
-    {file = "pyqt5_sip-12.20.1-cp314-cp314-win_amd64.whl", hash = "sha256:6b086f44af4a01241f7941b846b05367385988a448608d28a97305aee8c43c36"},
-    {file = "pyqt5_sip-12.20.1-cp315-cp315-macosx_10_15_universal2.whl", hash = "sha256:e510433fccd10adffb1e32752da8410b1a568fcdc9d5cc4a30ab5d3bb10640f7"},
-    {file = "pyqt5_sip-12.20.1-cp315-cp315-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:462040f2d3450d3fc6ebd4e30cdaee7e30db8bb02544f367d9120437fb77d025"},
-    {file = "pyqt5_sip-12.20.1-cp315-cp315-win32.whl", hash = "sha256:08e5a1c77fd362d8fc8f5f5f0e92c0123a719da04ffe916c8eafef8d3aaa8a87"},
-    {file = "pyqt5_sip-12.20.1-cp315-cp315-win_amd64.whl", hash = "sha256:77ed5391e746d531d9a292e19ad5ce8540e56ebec33c74f6ca0a74be7f63fff6"},
-    {file = "pyqt5_sip-12.20.1.tar.gz", hash = "sha256:b94f0c7cf8f6335adb90aab1981756c94e1250854dbcc209271ba8c058c4ddbb"},
+    {file = "pyqt5_sip-12.20.2-cp310-cp310-macosx_10_9_universal2.whl", hash = "sha256:5db377484baa6af289df109932473ffbf79307e0d593cde67c7a405557ce99ae"},
+    {file = "pyqt5_sip-12.20.2-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:9dbd21d6d33a1d29ab8337592b7d948a146882b750d9bd17cd8dbfe51c90195d"},
+    {file = "pyqt5_sip-12.20.2-cp310-cp310-win32.whl", hash = "sha256:444004466c9f7e92fb2d4e8f31e0ecc42c06c696e39d2e6553b9fe7cb098f6db"},
+    {file = "pyqt5_sip-12.20.2-cp310-cp310-win_amd64.whl", hash = "sha256:dafb48c84640f0ebec2bc93b1faa5ab70096c5ef8e9cd23fdc1238141ea7a953"},
+    {file = "pyqt5_sip-12.20.2-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:44d7714440016dd613b2915c0c93c8a725fd9bfcad919dbd27cc32bae37f7da5"},
+    {file = "pyqt5_sip-12.20.2-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:6391f901b278468bb7d40cff7d21b3cfe951b9c53594436eaa87c2de55629c3f"},
+    {file = "pyqt5_sip-12.20.2-cp311-cp311-win32.whl", hash = "sha256:1176912a7544d515169e8902b1f1ff212ed23650a1efe32b93e18b602e20ac2b"},
+    {file = "pyqt5_sip-12.20.2-cp311-cp311-win_amd64.whl", hash = "sha256:ef9525b2ac49da111dc6bb03b32417297ac74127e8073c019351a1b71af16ff1"},
+    {file = "pyqt5_sip-12.20.2-cp312-cp312-macosx_10_9_universal2.whl", hash = "sha256:57a8d7801c7af718bfe0be0ed6d24fad68d0f8ddca34004e0e91cf1eaba36821"},
+    {file = "pyqt5_sip-12.20.2-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:b4a93f37e0a49bf7c7205e6c48b4e9e2bc022da96357fdf6b7c627d3ffa79727"},
+    {file = "pyqt5_sip-12.20.2-cp312-cp312-win32.whl", hash = "sha256:3f533525169a224fa2c3a366ae9fb1365a7ed5171e6222d6dc1a8d89797f4c55"},
+    {file = "pyqt5_sip-12.20.2-cp312-cp312-win_amd64.whl", hash = "sha256:3a6e205c517cd7b76eeed9f92ea67f06dce39157a15e247330542fdddabe1873"},
+    {file = "pyqt5_sip-12.20.2-cp313-cp313-macosx_10_13_universal2.whl", hash = "sha256:9dfeeacad398b48386b668218664aeb9b3c830ce72606e1b6eeb91e1d3e6d125"},
+    {file = "pyqt5_sip-12.20.2-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:170f788d38d6281835acc8964906ee2d020d8d287aded00b565fb1546143dac1"},
+    {file = "pyqt5_sip-12.20.2-cp313-cp313-win32.whl", hash = "sha256:0ec8d8c1fca9e4ea327e1307d473dc52daf10fa1f0679ca7fb395247da278f93"},
+    {file = "pyqt5_sip-12.20.2-cp313-cp313-win_amd64.whl", hash = "sha256:451a0799b013a970cf29d5d44de1bee6b005913762c4fad7e0cf23e149f2a280"},
+    {file = "pyqt5_sip-12.20.2-cp314-cp314-macosx_10_15_universal2.whl", hash = "sha256:156538d14cb8b1d411f7782f73cfb624f21ba73b5d0454d843ba266e541ebacb"},
+    {file = "pyqt5_sip-12.20.2-cp314-cp314-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:b1725a254e63f8fad83579283613a20aadb57b4d378c1c3e8e15c441f8703d86"},
+    {file = "pyqt5_sip-12.20.2-cp314-cp314-win32.whl", hash = "sha256:675e6640ed29351d2d8e0366c3e6ea32118071d11c2f47cdbcbe80cf8d0f6302"},
+    {file = "pyqt5_sip-12.20.2-cp314-cp314-win_amd64.whl", hash = "sha256:315f1f50f5e1a9302bf81622dd18101e9d841f086c32702d52fa928bb8a7296a"},
+    {file = "pyqt5_sip-12.20.2-cp315-cp315-macosx_10_15_universal2.whl", hash = "sha256:f0dc24d0535198bf23feaebef0fbcb507665ce33bc9b2bd8ffdbe454da8f97aa"},
+    {file = "pyqt5_sip-12.20.2-cp315-cp315-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:c9e1ff220ff620fa687b1e4ffbf36a0f087e72413403b30ee3eba99b8129b1fb"},
+    {file = "pyqt5_sip-12.20.2-cp315-cp315-win32.whl", hash = "sha256:a731d7872ce2c360c887fa9719493c027d094246752c99ef2d612d534764f622"},
+    {file = "pyqt5_sip-12.20.2-cp315-cp315-win_amd64.whl", hash = "sha256:d511dcaf501fcb25e2a88c3e04801c8c9a74071699bd918d568515933cd37da3"},
+    {file = "pyqt5_sip-12.20.2.tar.gz", hash = "sha256:c62db22bf7ef3a82e196f01276e103523128b3ebbd5c8240811cb4bc4d609aee"},
 ]
 
 [[package]]
